@@ -1,0 +1,27 @@
+Clara: Hi, welcome to the onboarding session. We have your demo notes. Let's go through any updates or changes.
+
+Client: Thanks. So a few things have changed since our demo.
+
+Clara: Sure, go ahead.
+
+Client: First, we now also offer slab leak detection and water line replacement. So add those to our services.
+
+Clara: Got it. Anything else?
+
+Client: Yes, our hours have changed slightly. We're now open Monday through Saturday, 7:00 AM to 6:00 PM Central time.
+
+Clara: Okay, updated. Any changes to emergency handling?
+
+Client: Emergency calls should still go to the on-call technician, but we have a new number: 512-555-0250. And if no one answers after 3 tries, the fallback message should be: "I sincerely apologize for the inconvenience. A technician will contact you within 10 minutes."
+
+Clara: Understood. Anything about after hours?
+
+Client: After hours non-emergency calls, tell them we now open at 7 AM so they can call back early morning too.
+
+Clara: Any new integrations?
+
+Client: We also started using Housecall Pro alongside ServiceTitan for dispatching.
+
+Clara: Any other notes?
+
+Client: Note: Also ask callers for their service address upfront, even for non-emergencies. It helps us route better.

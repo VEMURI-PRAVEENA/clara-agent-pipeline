@@ -1,0 +1,17 @@
+{
+  "company_name": "now open Monday through Saturday",
+  "business_hours": {
+    "days": "Monday through Saturday",
+    "start": "7:00 AM",
+    "end": "6:00 PM",
+    "timezone": "Central"
+  },
+  "services_supported": [
+    "slab leak detection and water line replacement"
+  ],
+  "call_transfer_rules": {
+    "fallback_message": "after 3 tries, the fallback message should be: \"I sincerely apologize for the inconvenience"
+  },
+  "after_hours_flow_summary": "non-emergency calls, tell them we now open at 7 AM so they can call back early morning too",
+  "notes": "offer slab leak detection and water line replacement"
+}

@@ -1,0 +1,35 @@
+{
+  "account_id": "acct_001",
+  "company_name": "Greenfield Plumbing Services",
+  "business_hours": {
+    "days": "Monday through Friday",
+    "start": "8:00 AM",
+    "end": "5:00 PM",
+    "timezone": "Central"
+  },
+  "office_address": "4521 Maple Drive, Suite 200, Austin, Texas 78701",
+  "services_supported": [
+    "do you offer?",
+    "Client: We handle residential plumbing",
+    "commercial plumbing",
+    "water heater installation",
+    "drain cleaning",
+    "and emergency leak repair"
+  ],
+  "emergency_definition": "any active water leak, sewage backup, or gas line issue",
+  "emergency_routing_rules": "our front desk at extension 100",
+  "non_emergency_routing_rules": "our front desk at extension 100",
+  "call_transfer_rules": {
+    "timeout": "30 seconds",
+    "retries": "2",
+    "fallback_message": "after 30 seconds, take a message"
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": "and it's not an emergency?\n\nClient: After hours, just take their name, number, and what they need",
+  "office_hours_flow_summary": "Answer calls and transfer to appropriate department.",
+  "questions_or_unknowns": [
+    "Integration/software constraints not mentioned"
+  ],
+  "notes": "Always ask if the caller is a current customer or a new customer",
+  "version": "v1"
+}

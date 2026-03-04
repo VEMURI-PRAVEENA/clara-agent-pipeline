@@ -1,0 +1,39 @@
+Clara: Hi, thank you for joining the demo today. Can you tell me a bit about your company?
+
+Client: Sure! We are Greenfield Plumbing Services. We've been in business for about 12 years now.
+
+Clara: Great! And where is your office located?
+
+Client: Our office is at 4521 Maple Drive, Suite 200, Austin, Texas 78701.
+
+Clara: Perfect. What are your business hours?
+
+Client: We're open Monday through Friday, 8:00 AM to 5:00 PM Central time. We're closed on weekends.
+
+Clara: Got it. And what services do you offer?
+
+Client: We handle residential plumbing, commercial plumbing, water heater installation, drain cleaning, and emergency leak repair.
+
+Clara: What would you consider an emergency call?
+
+Client: An emergency would be any active water leak, sewage backup, or gas line issue. Those need immediate attention.
+
+Clara: Understood. How should we handle emergency calls?
+
+Client: Emergency calls should go to our on-call technician at 512-555-0199. If they don't answer, try again once more, then take a message and tell the caller we'll call back within 15 minutes.
+
+Clara: And for non-emergency calls during business hours?
+
+Client: Non-emergency calls go to our front desk at extension 100. If no one answers after 30 seconds, take a message.
+
+Clara: What if a call comes in after hours and it's not an emergency?
+
+Client: After hours, just take their name, number, and what they need. Tell them someone will call them back the next business day.
+
+Clara: Are there any software systems or integrations we should know about?
+
+Client: We use ServiceTitan for scheduling and dispatch. Everything needs to go through ServiceTitan.
+
+Clara: Any other notes or special instructions?
+
+Client: Note: Always ask if the caller is a current customer or a new customer. That helps our team prioritize.

@@ -1,0 +1,39 @@
+Clara: Welcome to the demo. Tell me about your business.
+
+Client: We are Sunrise Family Dental. We're a dental practice in Phoenix, Arizona.
+
+Clara: Where is your office located?
+
+Client: 7890 Camelback Road, Suite 110, Phoenix, Arizona 85016.
+
+Clara: What are your hours of operation?
+
+Client: We're open Monday through Thursday, 9:00 AM to 6:00 PM, and Friday 9:00 AM to 1:00 PM. We're on Mountain time. Closed weekends.
+
+Clara: What services do you provide?
+
+Client: We offer general dentistry, cosmetic dentistry, orthodontics, teeth whitening, and dental implants.
+
+Clara: How do you define an emergency?
+
+Client: An emergency is severe tooth pain, a knocked-out tooth, uncontrolled bleeding, or a dental abscess.
+
+Clara: Where should emergency calls be routed?
+
+Client: Emergency calls should transfer to Dr. Martinez's cell at 602-555-0342. If she doesn't pick up, try the office manager at 602-555-0100.
+
+Clara: And regular non-emergency calls?
+
+Client: Non-emergency calls route to our receptionist at the main line. If they don't answer within 20 seconds, take a message.
+
+Clara: After hours process?
+
+Client: After hours for non-emergencies, take a message. For emergencies, still try Dr. Martinez first.
+
+Clara: Any software we need to know about?
+
+Client: We use Dentrix for patient management. All new appointments must be noted for Dentrix entry.
+
+Clara: Anything else?
+
+Client: Note: Always confirm if the patient has been to our office before and ask for their date of birth for verification.

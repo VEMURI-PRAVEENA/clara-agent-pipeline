@@ -1,0 +1,35 @@
+{
+  "account_id": "acct_002",
+  "company_name": "Sunrise Family Dental",
+  "business_hours": {
+    "days": "Monday through Thursday, 9:00 AM to 6:00 PM, and Friday",
+    "start": "9:00 AM",
+    "end": "6:00 PM",
+    "timezone": "Mountain"
+  },
+  "office_address": "7890 Camelback Road, Suite 110, Phoenix, Arizona 85016",
+  "services_supported": [
+    "do you provide?",
+    "Client: We offer general dentistry",
+    "cosmetic dentistry",
+    "orthodontics",
+    "teeth whitening",
+    "and dental implants"
+  ],
+  "emergency_definition": "severe tooth pain, a knocked-out tooth, uncontrolled bleeding, or a dental abscess",
+  "emergency_routing_rules": "our receptionist at the main line",
+  "non_emergency_routing_rules": "our receptionist at the main line",
+  "call_transfer_rules": {
+    "timeout": "30 seconds",
+    "retries": "2",
+    "fallback_message": "We will make sure someone calls you back as soon as possible."
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": "process?\n\nClient: After hours for non-emergencies, take a message",
+  "office_hours_flow_summary": "Answer calls and transfer to appropriate department.",
+  "questions_or_unknowns": [
+    "Integration/software constraints not mentioned"
+  ],
+  "notes": "Always confirm if the patient has been to our office before and ask for their date of birth for verification",
+  "version": "v1"
+}

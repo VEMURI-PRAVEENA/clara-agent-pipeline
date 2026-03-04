@@ -1,0 +1,16 @@
+{
+  "company_name": "now open Friday 9",
+  "business_hours": {
+    "days": "Monday-Friday",
+    "start": "9:00 AM",
+    "end": "3:00 PM",
+    "timezone": "EST"
+  },
+  "services_supported": [
+    "pediatric dentistry services"
+  ],
+  "emergency_routing_rules": "our new automated scheduling line at extension 200",
+  "non_emergency_routing_rules": "our new automated scheduling line at extension 200",
+  "after_hours_flow_summary": "answering service at 602-555-0400 first, then try Dr",
+  "notes": "provide pediatric dentistry services"
+}

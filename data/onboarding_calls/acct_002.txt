@@ -1,0 +1,21 @@
+Clara: Welcome to onboarding. Let's review any updates since your demo.
+
+Client: Hi, yes. We have a couple of updates.
+
+Clara: Go ahead.
+
+Client: We now also provide pediatric dentistry services. Please add that.
+
+Client: Also, our Friday hours have changed. We're now open Friday 9:00 AM to 3:00 PM instead of 1:00 PM.
+
+Clara: Got it. Any emergency updates?
+
+Client: Emergency calls should now go to our new after-hours answering service at 602-555-0400 first, then try Dr. Martinez if the service can't handle it.
+
+Clara: Non-emergency changes?
+
+Client: Non-emergency calls transfer to our new automated scheduling line at extension 200.
+
+Clara: Anything else?
+
+Client: Note: Important update — we now accept walk-ins on Saturdays from 9 AM to 12 PM for emergencies only. Make sure callers know about Saturday availability.

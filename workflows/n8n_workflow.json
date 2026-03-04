@@ -1,0 +1,46 @@
+{
+  "name": "Clara Agent Pipeline - n8n Workflow",
+  "description": "Conceptual n8n workflow for automating the Clara Agent Pipeline.",
+  "nodes": [
+    {
+      "id": "trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "name": "Manual Trigger",
+      "position": [250, 300]
+    },
+    {
+      "id": "extract_demo",
+      "type": "n8n-nodes-base.executeCommand",
+      "name": "Extract Demo Calls",
+      "parameters": { "command": "python scripts/extract_demo.py" },
+      "position": [450, 300]
+    },
+    {
+      "id": "generate_agent",
+      "type": "n8n-nodes-base.executeCommand",
+      "name": "Generate Agent Specs",
+      "parameters": { "command": "python scripts/generate_agent.py" },
+      "position": [650, 300]
+    },
+    {
+      "id": "extract_onboarding",
+      "type": "n8n-nodes-base.executeCommand",
+      "name": "Extract Onboarding Updates",
+      "parameters": { "command": "python scripts/extract_onboarding.py" },
+      "position": [850, 300]
+    },
+    {
+      "id": "apply_patch",
+      "type": "n8n-nodes-base.executeCommand",
+      "name": "Apply Patches & Generate v2",
+      "parameters": { "command": "python scripts/apply_patch.py" },
+      "position": [1050, 300]
+    }
+  ],
+  "connections": {
+    "trigger": { "main": [["extract_demo"]] },
+    "extract_demo": { "main": [["generate_agent"]] },
+    "generate_agent": { "main": [["extract_onboarding"]] },
+    "extract_onboarding": { "main": [["apply_patch"]] }
+  }
+}
